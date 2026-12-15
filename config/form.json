@@ -1,0 +1,20 @@
+{
+  "branding": {
+    "name": "ticgiting Support",
+    "logo": "/logo.svg",
+    "primaryColor": "#1f6feb",
+    "supportContact": "support@example.com",
+    "privacyNotice": "We use your details only to handle this request. Avoid including unnecessary personal data in screenshots.",
+    "disclaimer": { "version": "2026-12-01", "text": "I confirm this request contains no secrets or passwords." }
+  },
+  "fields": [
+    { "id": "email", "type": "email", "label": "Your email", "required": true, "maxLength": 254 },
+    { "id": "title", "type": "text", "label": "Summary", "required": true, "minLength": 5, "maxLength": 120 },
+    { "id": "type", "type": "select", "label": "Request type", "required": true, "options": ["bug", "question", "access", "incident"] },
+    { "id": "priority", "type": "select", "label": "Priority", "required": true, "options": ["p1", "p2", "p3"] },
+    { "id": "description", "type": "markdown", "label": "Details", "required": true, "minLength": 10, "maxLength": 10000, "help": "Markdown supported." },
+    { "id": "screenshots", "type": "file", "label": "Screenshots", "required": false, "help": "PNG, JPEG or WebP, up to 3 files, 5 MB each." }
+  ],
+  "sla": { "p1": "24h", "p2": "3d", "p3": "7d" },
+  "attachments": { "maxFiles": 3, "maxBytes": 5242880, "types": ["image/png", "image/jpeg", "image/webp"] }
+}

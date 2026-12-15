@@ -1,0 +1,13 @@
+:root { --primary: #1f6feb; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f6f8fa; color: #1f2328; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; gap: 12px; align-items: center; }
+.field { margin: 16px 0; display: flex; flex-direction: column; gap: 4px; }
+label { font-weight: 600; }
+input, select, textarea { font: inherit; padding: 8px; border: 1px solid #d0d7de; border-radius: 6px; background: #fff; }
+textarea { min-height: 140px; }
+.help, .note { color: #59636e; font-size: 0.9em; font-weight: 400; }
+.error { color: #cf222e; font-size: 0.9em; }
+.check { display: flex; gap: 8px; font-weight: 400; margin: 16px 0; }
+button { background: var(--primary); color: #fff; border: 0; border-radius: 6px; padding: 10px 20px; font: inherit; cursor: pointer; }
+button:disabled { opacity: 0.6; }

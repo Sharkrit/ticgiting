@@ -1,0 +1,24 @@
+name = "ticgiting"
+pages_build_output_dir = "public"
+compatibility_date = "2024-12-01"
+
+[vars]
+GITHUB_OWNER = "Sharkrit"
+GITHUB_REPO = "ticgiting"
+APP_ORIGIN = "http://localhost:8788"
+ALLOWED_ORIGINS = "http://localhost:8788"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ticgiting"
+database_id = "REPLACE_ME"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "ATTACHMENTS"
+bucket_name = "ticgiting-attachments"
+
+# Secrets (wrangler pages secret put):
+# GITHUB_APP_ID, GITHUB_APP_INSTALLATION_ID, GITHUB_APP_PRIVATE_KEY (PKCS#8 PEM),
+# GITHUB_OAUTH_CLIENT_ID, GITHUB_OAUTH_CLIENT_SECRET, SESSION_SECRET,
+# TURNSTILE_SECRET, EMAIL_API_URL, EMAIL_API_KEY, EMAIL_FROM
